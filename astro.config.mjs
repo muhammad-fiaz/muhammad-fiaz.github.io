@@ -7,7 +7,9 @@ import markdoc from "@astrojs/markdoc";
 import mdx from "@astrojs/mdx";
 
 import partytown from "@astrojs/partytown";
+import { createRequire } from 'module';
 
+const require = createRequire(import.meta.url);
 // https://astro.build/config
 export default defineConfig({
   output: "static",
