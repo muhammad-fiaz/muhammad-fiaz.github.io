@@ -1,17 +1,13 @@
 <div style="display: flex; justify-content: center; align-items: center; height: 100vh; flex-direction: column; text-align: center;">
-  <h1 style="text-align: center;">🌐 muhammad-fiaz.github.io</h1>
+ <h1 style="text-align: center;"> muhammad-fiaz.github.io</h1>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 </div>
-
-
-
-
 
 <br>
 
-> Make sure to ⭐ the repo if you found it helpful!
+> Make sure to the repo if you found it helpful!
 
-
-## 🚀 Getting Started
+## Getting Started
 
 Clone the repo:
 
@@ -21,25 +17,25 @@ cd muhammad-fiaz.github.io
 npm install
 ```
 
-### 📌 Development
+### Development
 
 ```bash
 npm run dev
 ```
 
-### 📌 Production Build
+### Production Build
 
 ```bash
 npm run build
 ```
 
-### 📌 Preview Build
+### Preview Build
 
 ```bash
 npm run preview
 ```
 
-## 🌍 Deployment
+## Deployment
 
 This project is optimized for deployment on [Netlify](https://www.netlify.com/) or [GitHub Pages](https://pages.github.com/). To deploy on GitHub Pages:
 
@@ -47,26 +43,26 @@ This project is optimized for deployment on [Netlify](https://www.netlify.com/) 
 - Push the build output (`dist` folder) to the root of that repo
 - Or configure Netlify to deploy the `dist/` folder directly from your main branch
 
-## 🔧 Configuration
+## Configuration
 
 Make changes in:
 
-- `src/pages/index.astro` – main homepage content
-- `src/assets/` – for images and static content
-- `astro.config.mjs` – modify integrations or base settings
+- `src/pages/index.astro` - main homepage content
+- `src/assets/` - for images and static content
+- `astro.config.mjs` - modify integrations or base settings
 
-## 🧠 Linting & Type Checking
+## Linting & Type Checking
 
 ```bash
 npm run check   # Type check with Astro
 npm run eslint  # Lint source files
 ```
 
-## 📬 Contact
+## Contact
 
 If you have any questions or feedback, feel free to reach out at [contact@muhammadfiaz.com](mailto:contact@muhammadfiaz.com)
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork this repo
 2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
@@ -76,4 +72,8 @@ If you have any questions or feedback, feel free to reach out at [contact@muhamm
 
 ---
 
-Made with ❤️ by **Muhammad Fiaz**
+Made with by **Muhammad Fiaz**
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
