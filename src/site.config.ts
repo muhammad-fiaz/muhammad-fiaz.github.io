@@ -39,8 +39,7 @@ export const siteConfig = {
     orcid: "https://orcid.org/0009-0001-5935-7878",
     linktree: "https://links.muhammadfiaz.com/",
     portfolio: "https://muhammadfiaz.com",
-    sponsors: "https://github.com/sponsors/muhammad-fiaz",
-    donate: "https://pay.muhammadfiaz.com/"
+    sponsors: "https://github.com/sponsors/muhammad-fiaz"
   },
 
   analytics: {
